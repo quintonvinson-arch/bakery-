@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sweet Crumbs Bakery</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff7f0;
+            color: #333;
+        }
+
+        header {
+            background-color: #d18b5f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #f2c9a0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #b05a2a;
+        }
+
+        .menu-item {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+
+        footer {
+            background-color: #d18b5f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sweet Crumbs Bakery</h1>
+    <p>Fresh baked goods made daily</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Sweet Crumbs Bakery is a small local bakery specializing in fresh bread,
+        pastries, and desserts. Everything is baked daily using simple ingredients
+        and traditional recipes.
+    </p>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-item">
+        <strong>Chocolate Croissants</strong> – Flaky and rich
+    </div>
+
+    <div class="menu-item">
+        <strong>Fresh Bread Loaves</strong> – Baked every morning
+    </div>
+
+    <div class="menu-item">
+        <strong>Cupcakes</strong> – Vanilla, chocolate, and red velvet
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: sweetcrumbsbakery@example.com</p>
+    <p>Phone: (555) 123-4567</p>
+</section>
+
+<footer>
+    <p>© 2026 Sweet Crumbs Bakery</p>
+</footer>
+
+</body>
+</html>
